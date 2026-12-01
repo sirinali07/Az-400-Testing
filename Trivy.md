@@ -317,18 +317,6 @@ Other ways to fix findings:
 
 ---
 
-## Knowledge check
-
-1. Why do container images have vulnerabilities even if your own code is secure?
-2. What does `--ignore-unfixed` do, and why is it useful?
-3. What is the default exit code of `trivy image`, and why does that matter in a pipeline?
-4. Why should the scan run **before** the push to ACR?
-5. Why should you pin the Trivy version instead of installing the latest?
-6. How does a chiseled base image reduce vulnerabilities?
-
-
----
-
 ## Cleanup
 
 > **Warning:** deleting the resource group permanently deletes the ACR and all images in it. This cannot be undone.
